@@ -171,7 +171,7 @@ classDiagram
 - `ReceptaService` comprova la visibilitat (404) i la propietat (403).
 - `ValoracioService` comprova que la recepta existeix i és visible (404) i que no és de l'usuari (403), i calcula la mitjana.
 - `UsuariService` desa el hash BCrypt i esborra el compte.
-- El login i el logout els gestiona Spring Security. `AuthController` només n'exposa les rutes.
+- `AuthController.login` rep el JSON `LoginEntrada`, autentica amb l'`AuthenticationManager` de Spring Security i desa l'usuari autenticat a la sessió (cookie). `logout` invalida la sessió. No es fa servir el formulari de login per defecte de Spring.
 
 ### Paquets
 

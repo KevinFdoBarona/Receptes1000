@@ -33,7 +33,7 @@ El repartiment d'hores i de tasques es va aprovar el 24-12-2026. Són estimacion
 | **T03** | Script SQL de [`dades.md`](dades.md), entitats i repositoris | T02 | Diego | 6 | 5 | L'app arrenca amb `validate` i desa i llegeix una recepta |
 | **T04** | Dades de prova: usuaris A, B i C i receptes pròpies | T03 | Marc | 3 | 5 | L'script es pot tornar a executar sobre una BD buida |
 | **T05** | Prova petita a l'EC2 d'AWS Academy (condicionada) | T02 | Kevin | 2 | 5 | La imatge `linux/arm64` respon des de fora en una `t4g.small`, o s'activa la demo local |
-| **T06** | Sessions, BCrypt, CSRF i format d'errors | T03 | Kevin | 8 | 6 | Una ruta protegida dona 401 sense sessió i 403 sense CSRF (ACC-04) |
+| **T06** | Sessions, BCrypt, CSRF i format d'errors | T03 | Kevin | 8 | 6 | Una ruta protegida de prova dona 401 sense sessió i 403 sense CSRF (ACC-04 es prova a T17, quan existeixen la cerca i el detall) |
 | **T07** | API de registre, login, logout i esborrar el compte | T06 | Kevin | 6 | 6 | Passen ACC-01 i ACC-03. El login correcte dona 204, l'incorrecte 401, i el logout tanca la sessió |
 | **T08** | Base del front-end: estils, navegació i crides `fetch` amb CSRF | T01 | Marc | 7 | 6 | Funciona a 360 px sense desplaçament horitzontal |
 | **T09** | Pantalles de registre, login i compte, i textos legals | T07, T08 | Marc | 8 | 7 | Es completen CU01, CU02, CU10 i CU11 al navegador |

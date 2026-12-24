@@ -33,7 +33,7 @@
 | Decisió | Per què |
 |---|---|
 | No es pot valorar una recepta pròpia: **403**, i el botó no apareix. | Evita que algú s'inflí la mitjana. |
-| Ingredients en text lliure: nom i quantitat. Cada ingredient pertany a una recepta i s'esborra amb ella. | És més senzill que un catàleg i suficient per a l'MVP. |
+| Ingredients en text lliure: nom (obligatori) i quantitat (opcional). Cada ingredient pertany a una recepta i s'esborra amb ella. | És més senzill que un catàleg i suficient per a l'MVP. |
 | Si una recepta pública passa a privada, les valoracions es conserven però no es mostren. Si torna a ser pública, reapareixen. | No es perden dades i no es revela res d'una recepta privada. |
 | Obrir la recepta privada d'un altre usuari dona **404**, igual que una d'inexistent. Substitueix el «403 o redirigeix» del dossier UT02. | No revela que la recepta existeix. |
 | Editar o eliminar una recepta **pública** d'un altre usuari dona **403**. | La recepta es veu, però no és seva. |

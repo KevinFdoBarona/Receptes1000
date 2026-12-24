@@ -81,7 +81,7 @@ erDiagram
 
 ## Script de creació · MariaDB 10.11
 
-S'executa sobre un esquema buit. Per a T03 es pot copiar a `src/main/resources/schema.sql` o a l'script d'inicialització del contenidor de MariaDB.
+S'executa sobre un esquema buit. A T03 es desa a `db/schema.sql` i es munta a `/docker-entrypoint-initdb.d/` del contenidor de MariaDB, que l'executa en crear el volum per primer cop.
 
 ```sql
 CREATE TABLE usuari (

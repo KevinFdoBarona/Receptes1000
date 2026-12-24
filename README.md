@@ -19,7 +19,7 @@ Receptes1000 és una **aplicació web per guardar, cercar, compartir i valorar r
 
 | ID | Funcionalitat | Què fa |
 |---|---|---|
-| **F1** | Gestionar receptes | L'usuari crea, edita, consulta i elimina les seves receptes: nom, ingredients (nom i quantitat), passos i visibilitat pública o privada. **Per defecte, són privades** |
+| **F1** | Gestionar receptes | L'usuari crea, edita, consulta i elimina les seves receptes: nom, ingredients (nom i, opcionalment, quantitat), passos i visibilitat pública o privada. **Per defecte, són privades** |
 | **F2** | Cercar i consultar | L'usuari cerca per nom o per ingredient entre les seves receptes i les públiques dels altres, i n'obre el detall |
 | **F3** | Valorar | L'usuari puntua d'1 a 5 estrelles les receptes públiques dels altres i en veu la mitjana |
 
