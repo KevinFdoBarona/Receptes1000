@@ -41,7 +41,7 @@ Vegeu `abast.md`. Hi ha tres precisions noves: només es valoren receptes públi
 | Git i GitHub | Totes | Repositori i context. | Disponible. |
 | Paper o eina de diagrames gratuïta | 2 | Bocets i esquemes. | Disponible. |
 | Persones per al contrast i la prova dels bocets | 1, 2, 5 | Contrastar necessitats i provar la cerca. | **Pendent**: ningú confirmat. Cal consentiment informat i respostes anònimes. |
-| Servidor per a la demostració | 6 | Mostrar l'aplicació. | EC2 d'AWS Academy (`t4g.small`). **Pendent** que la docent confirmi el compte. Alternativa: demostració en local. |
+| Servidor per a la demostració | 6 | Mostrar l'aplicació. | EC2 (`t4g.small`) amb el compte educatiu d'AWS Academy. Alternativa: demostració en local. En un ús real, compte d'AWS propi i de pagament. |
 | Docent | 2, 6 | Validar disseny i lliurament. | Revisió prevista 16-11; lliurament 23-11 per confirmar. |
 | Eina d'IA conversacional | 1, 2, 6 | Prova del context i detecció de buits; l'equip valida. | Disponible; eina per decidir. |
 

@@ -8,7 +8,7 @@ Les preguntes que encara estan obertes. **No s'han d'inventar les respostes.** Q
 
 | Pregunta | Qui la resol | Quan | Què bloqueja | Alternativa |
 |---|---|---|---|---|
-| La docent confirma el compte d'AWS Academy, i s'hi pot crear una `t4g.small` (ARM)? | Kevin, amb la docent | Abans de T05 (setmana del 18-01-2027) | Només la demo a l'EC2 (T05, T21) | Demo local amb Docker Compose |
+| La `t4g.small` (ARM) està disponible al compte educatiu d'AWS Academy? | Kevin, a T05 | Abans de T05 (setmana del 18-01-2027) | Només la demo a l'EC2 (T05, T21) | Demo local amb Docker Compose |
 | Qui farà la prova d'usabilitat? Cal consentiment i respostes anònimes | Tot l'equip | Abans de la setmana 9 (15-02-2027) | Només T19 (F2-03) | El llindar es declara «no validat» |
 | El llindar de 15 s per trobar una recepta és adequat? | Es confirma amb la prova d'usabilitat | Setmana 11 | Res: és provisional | — |
 | Quines són les hores reals de les fases 1 i 2? | Cada membre | Abans del dossier final (T22) | Res. Pot canviar el cost de personal | Es manté l'estimació de 48 h |

@@ -59,7 +59,7 @@ Vegeu el [diagrama de navegació](docs/pantalles.md#diagrama-de-navegació).
 | [`tasks/T12-api-cerca.md`](tasks/T12-api-cerca.md) | Exemple d'encàrrec omplert | Entrada per a l'agent |
 | [`context/`](context/) | Context de la UT01–UT02: necessitats, usuaris, abast, característiques, disseny i fonts | Antecedents |
 
-**Tecnologia:** JDK 21, Spring Boot 4.x, Maven, Spring Data JPA, Spring Security amb sessions i BCrypt, MariaDB 10.11, HTML + CSS + JavaScript amb `fetch`, i Docker Compose. Demo en una EC2 d'AWS Academy o, si no és possible, en local.
+**Tecnologia:** JDK 21, Spring Boot 4.x, Maven, Spring Data JPA, Spring Security amb sessions i BCrypt, MariaDB 10.11, HTML + CSS + JavaScript amb `fetch`, i Docker Compose. Proves i demo en una EC2 amb el compte educatiu d'AWS Academy o, si no és possible, en local. Si el producte es posés en marxa de veritat, es faria servir un compte d'AWS propi i de pagament.
 
 ## Per on començar a construir
 
@@ -97,7 +97,7 @@ flowchart LR
 
 | Pregunta | Qui la resol | Què bloqueja |
 |---|---|---|
-| La docent confirma el compte d'AWS Academy, i s'hi pot crear una `t4g.small`? | Kevin, amb la docent | Només la demo a l'EC2. Alternativa: demo local |
+| La `t4g.small` (ARM) està disponible al compte educatiu d'AWS Academy? Es comprova a T05 | Kevin | Només la demo a l'EC2. Alternativa: demo local |
 | Qui farà la prova d'usabilitat (amb consentiment i respostes anònimes)? | Tot l'equip, abans de la setmana 9 | Només T19 (F2-03) |
 | El llindar de 15 s per trobar una recepta és adequat? | Es confirma amb la prova d'usabilitat | Res: és provisional |
 | Quines són les hores reals de les fases 1 i 2? | Cada membre | Res. Pot canviar el cost de personal |

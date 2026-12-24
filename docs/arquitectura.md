@@ -64,7 +64,7 @@ flowchart LR
 | Integració | Estat | Alternativa |
 |---|---|---|
 | Aplicació i MariaDB | **Confirmada en part.** L'SQL es va provar el 06-11-2026 i de nou el 24-12-2026 (vegeu [`dades.md`](dades.md#script-de-creació--mariadb-1011)). Falta provar-ho amb Spring Boot (T03) | Cap: és imprescindible |
-| EC2 d'AWS (AWS Academy) | **Pendent, condicionada.** Cal que la docent confirmi el compte i comprovar que la `t4g.small` està permesa (T05) | Demo local amb Docker Compose |
+| EC2 d'AWS (compte educatiu d'AWS Academy) | **Condicionada.** Cal comprovar a T05 que la `t4g.small` hi està disponible. En un ús real, compte propi de pagament | Demo local amb Docker Compose |
 | Serveis de tercers | No n'hi ha cap a l'MVP | — |
 
 ## B2 · Classes
@@ -339,5 +339,5 @@ La cerca de l'MVP no té paginació. Si les proves amb el volum de dades previst
 
 | Pregunta | Qui la resol | Què bloqueja |
 |---|---|---|
-| La docent confirma el compte d'AWS Academy, i la `t4g.small` hi està permesa? | Kevin, amb la docent | Només la demo a l'EC2 (T05, T21). Alternativa: demo local |
+| La `t4g.small` està disponible al compte educatiu d'AWS Academy? | Kevin, a T05 | Només la demo a l'EC2 (T05, T21). Alternativa: demo local |
 | Quina versió 4.0.x exacta de Spring Boot es fa servir? | Kevin, a T01 | Res: es fixa en crear el projecte |

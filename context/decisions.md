@@ -65,7 +65,7 @@
 | Les receptes públiques es mostren sense autor. | El model només té el correu, i no es mostra mai. |
 | **Spring Boot 4.x** (amb JDK 21). Substitueix la 3.x. | El suport gratuït de la 3.5 (l'última 3.x) va acabar el 30-06-2026. |
 | EC2: **`t4g.small` (ARM) amb una imatge `linux/arm64`**, construïda amb `docker buildx` o a l'EC2. | És barata i ARM, però Kevin i Diego treballen amb Windows x86. |
-| Compte d'**AWS Academy** (de classe) per a l'EC2. **Pendent que la docent ho confirmi.** Alternativa: demo local. | Cost zero per a l'equip. |
+| Per a les proves i la demo, l'EC2 es crea amb el **compte educatiu d'AWS Academy**. Si el producte es posés en marxa de veritat, es faria servir un **compte d'AWS propi i de pagament**, assumint el cost necessari. Alternativa: demo local. | Cost zero per a l'equip mentre és un projecte de curs. |
 | La Fase 3 comença el **18-01-2027** (setmana 5). La setmana 12 comença el 8-03-2027. | La setmana després del lliurament de la UT03. |
 | Les hores de les fases 1 i 2 es queden com a estimació (48 h) fins que hi hagi les reals. | No hi ha registre d'hores. |
 | Repartiment de tasques i hores de B4 aprovat (60 h per persona). | Les hores quadren per persona i per fase. |

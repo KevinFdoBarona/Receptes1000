@@ -129,7 +129,7 @@ flowchart TB
 | JDK 21, Maven i IDE | Servidor | Descàrrega gratuïta, no cal permís | Abans de T01 | `java -version` i el projecte compila | Per comprovar |
 | Docker Desktop i MariaDB 10.11 | BD i desplegament | Descàrrega gratuïta, no cal permís | Abans de T02 | Els contenidors arrenquen | Funciona al Mac de Marc (24-12-2026). Windows, per comprovar |
 | BD local de desenvolupament | Desenvolupar i provar | **No cal cap permís**: és un contenidor al mateix ordinador, amb dades inventades i sense dades personals reals | T02 | El contenidor arrenca | — |
-| Compte d'AWS Academy i EC2 | Demo final | La docent (compte de classe) | Abans de T05 | L'app mínima respon des de fora | **Pendent**: la docent ho ha de confirmar |
+| Compte educatiu d'AWS Academy i EC2 | Proves i demo final | La docent (compte de classe) | Abans de T05 | L'app mínima respon des de fora | Compte disponible. Falta comprovar la `t4g.small` a T05 |
 | Receptes d'exemple pròpies | Provar la cerca | Les prepara Marc | T04 | L'script les carrega | Pendent (T04) |
 | Participants per a la prova d'usabilitat | Mesurar la cerca | L'equip els busca | Abans de T19 | Consentiment signat i data acordada | **Pendent** |
 | Eina d'IA: Codex (Kevin, Diego) i Claude (Marc) | Encàrrecs de codi | Cada membre | Des de T01 | Llegeix `AGENTS.md` i respon bé a una prova de context | Per comprovar |
@@ -154,7 +154,7 @@ flowchart TB
 |---|---|---|---|---|---|---|---|
 | R1 | Una recepta privada arriba a un altre usuari | Mitjana | Molt alt | Filtre dins de la consulta i proves amb els usuaris A i B a cada canvi | S'atura la integració fins que es corregeix | Diego | T10, T12, T18 |
 | R2 | Spring Security (i el pas a Spring Boot 4.x) costa més del previst | Alta | Alt | Començar-hi la primera setmana de desenvolupament i fer servir la documentació oficial de la versió 4.x | Ajuda d'un segon membre i retallada de F3 | Kevin | T06, documentació oficial |
-| R3 | No hi ha compte d'AWS Academy o la instància va justa | Alta | Mitjà | Prova petita la setmana 5 | Demo local | Kevin | T05, T23 |
+| R3 | La `t4g.small` no està disponible a AWS Academy o la instància va justa | Alta | Mitjà | Prova petita la setmana 5 | Demo local | Kevin | T05, T23 |
 | R4 | Despesa inesperada a AWS | Baixa | Mitjà | Fer servir el compte de classe. Aturar la instància després de cada ús | S'eliminen la instància, el disc i la IP | Kevin | Consola d'AWS |
 | R5 | L'API i les pantalles no encaixen | Mitjana | Alt | Contractes de B3 revisats abans de programar | Es corregeix primer el contracte i després el codi | Kevin | Revisió conjunta, T16 |
 | R6 | Un agent d'IA (Codex o Claude) inventa regles o amplia l'abast | Alta | Alt | `AGENTS.md`, plantilla d'encàrrec i revisió per part d'una altra persona | Es descarta el canvi i s'aclareix l'encàrrec | Qui fa l'encàrrec | [`AGENTS.md`](../AGENTS.md), [`templates/encarrec.md`](../templates/encarrec.md) |
@@ -175,7 +175,7 @@ flowchart TB
 | Personal | 180 h × 20 €/h → 180 h × 13,7 €/h | 3.600 € | 2.466 € |
 | Equips | 3 ordinadors × 3 mesos × 50 €/mes | 450 € | 450 € |
 | Programari | Eines gratuïtes (JDK, Maven, MariaDB, Docker, Git) | 0 € | 0 € |
-| EC2 | Compte d'AWS Academy (pendent que la docent ho confirmi) | — | 0 € per a l'equip |
+| EC2 | Compte educatiu d'AWS Academy | — | 0 € per a l'equip |
 | **Total** | | **4.050 €** | **2.916 €** |
 
 - La diferència és de **−1.134 € (−28 %)**.
@@ -194,9 +194,9 @@ flowchart TB
 | Fase 6 · Lliurament | 15 | 205,50 € |
 | **Total** | **180** | **2.466,00 €** |
 
-### Referència: l'EC2 si no hi hagués compte de classe
+### Referència: l'EC2 en un compte propi (ús real)
 
-Amb el compte d'AWS Academy, la despesa per a l'equip és 0 €. Si la docent no el confirma i es fa servir un compte personal, el cost orientatiu seria aquest:
+Amb el compte educatiu d'AWS Academy, la despesa per a l'equip és 0 €. Si el producte es posés en marxa de veritat, es faria servir un compte d'AWS propi i es pagaria el que calgués. El cost orientatiu seria aquest:
 
 | Concepte | Preu de referència | Demo (40 h) | Mes sencer (730 h) |
 |---|---|---|---|
@@ -215,6 +215,6 @@ La **despesa real** és de 0 €. Els 2.916 € són el valor del treball i dels
 
 | Pregunta | Qui la resol | Què bloqueja |
 |---|---|---|
-| La docent confirma el compte d'AWS Academy, i s'hi pot crear una `t4g.small`? | Kevin, amb la docent | Només T05 i T21. Alternativa: demo local |
+| La `t4g.small` està disponible al compte educatiu d'AWS Academy? | Kevin, a T05 | Només T05 i T21. Alternativa: demo local |
 | Quines són les hores reals de les fases 1 i 2? | Cada membre | Res. Pot canviar el cost de personal |
 | Qui farà la prova d'usabilitat? | Tot l'equip, abans de la setmana 9 | Només T19 (F2-03) |
