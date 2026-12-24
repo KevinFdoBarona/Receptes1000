@@ -49,7 +49,7 @@
 | Repartiment per tipus de document: Part A (requisits, dades, pantalles), Part B (arquitectura, API, execució) i coordinació (dossier, README), amb revisions creuades. | Les tres funcionalitats comparteixen dades, API i pantalles. Si cadascú en documentés una, sortirien tres models incompatibles. |
 | Lliurament de la UT03: 15-01-2027. | Calendari de l'enunciat. |
 
-## Revisions conjuntes 1 i 2 (reunió núm. 3), 21-12-2026
+## Revisions conjuntes 1 i 2 (reunió núm. 5), 21-12-2026
 
 | Decisió | Per què |
 |---|---|
