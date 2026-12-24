@@ -4,7 +4,7 @@
 
 **Funció del document:** sortida del disseny i entrada compartida per a l'script SQL, les classes ([`arquitectura.md`](arquitectura.md#b2--classes)) i els contractes de l'API.
 
-Hi ha **un sol model de dades** per a les tres funcionalitats. L'estructura es va decidir l'01-12-2026 i els tipus, les longituds i la nul·labilitat es van aprovar a la revisió conjunta 1 (24-12-2026). **No es pot canviar sense una decisió de l'equip registrada a [`context/decisions.md`](../context/decisions.md).**
+Hi ha **un sol model de dades** per a les tres funcionalitats. L'estructura es va decidir l'01-12-2026 i els tipus, les longituds i la nul·labilitat es van aprovar a la revisió conjunta 1 (21-12-2026). **No es pot canviar sense una decisió de l'equip registrada a [`context/decisions.md`](../context/decisions.md).**
 
 ## Diagrama E/R
 

@@ -17,8 +17,8 @@ Cada fila: dada o hipòtesi, font i data, decisió i què falta comprovar. Una h
 | Hi ha una família i un restaurant disposats a col·laborar. | Hipòtesi | Sense font. | El contrast depèn d'això. | Contactar-los. |
 | L'equip dedica un nombre fix d'hores per setmana. | Hipòtesi | L'enunciat diu que la dedicació no està fixada. | Base del pla de recursos. | Confirmar hores per persona. |
 | La tarifa d'un desenvolupador junior és de 13,7 €/h. | Dada | Indeed Espanya, salari mitjà, actualitzat el 09-09-2026. | Cost de personal de la UT03 (substitueix els 20 €/h). | Cap. |
-| El suport gratuït de Spring Boot 3.5 va acabar el 30-06-2026. | Dada | https://endoflife.date/spring-boot, consulta del 22-12-2026. | Spring Boot 4.x (24-12-2026). | Fixar la versió 4.0.x exacta a T01. |
+| El suport gratuït de Spring Boot 3.5 va acabar el 30-06-2026. | Dada | https://endoflife.date/spring-boot, consulta del 22-12-2026. | Spring Boot 4.x (21-12-2026). | Fixar la versió 4.0.x exacta a T01. |
 | Preus orientatius de l'EC2 `t4g.small`, IPv4 i EBS. | Dada | instances.vantage.sh i aws.amazon.com (VPC i EBS pricing), consulta del 22-12-2026. | Referència per si no hi ha compte de classe. | Recalcular-los si es fa servir un compte personal. |
-| Les proves i la demo es fan amb el compte educatiu d'AWS Academy. | Dada | Equip, 24-12-2026. | EC2 amb cost zero per a l'equip. Per a un ús real, compte propi de pagament. | Que la `t4g.small` hi estigui disponible (T05). |
+| Les proves i la demo es fan amb el compte educatiu d'AWS Academy. | Dada | Reunió de l'equip, 21-12-2026. | EC2 amb cost zero per a l'equip. Per a un ús real, compte propi de pagament. | Que la `t4g.small` hi estigui disponible (T05). |
 | L'script SQL del model funciona a MariaDB 10.11. | Dada | Prova de l'equip del 24-12-2026 (Docker, ARM64): restriccions, filtre de privacitat, valoració i cascada. | Model aprovat a la revisió 1. | Provar-lo amb Spring Boot (T03). |
 | Organització dels documents per treballar amb agents (README, AGENTS.md, workflows, templates, tasks). | Dada | Infografies de classe PIM_PRES008, 24-12-2026. | Estructura del repositori. | Cap. |

@@ -4,7 +4,7 @@
 
 **Funció del document:** sortida del disseny, entrada per a la implementació (encàrrecs a l'agent) i base de validació dels contractes.
 
-Totes les decisions d'aquest document són vigents. Les rutes i els codis principals es van decidir l'01-12-2026; la resta (JSON, errors, CSRF, comportament de la sessió) es va aprovar a la revisió conjunta 2 (24-12-2026). Vegeu [`context/decisions.md`](../context/decisions.md).
+Totes les decisions d'aquest document són vigents. Les rutes i els codis principals es van decidir l'01-12-2026; la resta (JSON, errors, CSRF, comportament de la sessió) es va aprovar a la revisió conjunta 2 (21-12-2026). Vegeu [`context/decisions.md`](../context/decisions.md).
 
 ## B1 · Arquitectura
 

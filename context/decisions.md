@@ -13,7 +13,7 @@
 | Sessió 1 | Fem l'aplicació per a l'àmbit domèstic i el professional. | Cobreix les necessitats N1 a N5. |
 | Sessió 2 | MVP de tres funcionalitats: gestionar, cercar i valorar receptes. | És viable en tres mesos. |
 | Sessió 2 | «Marcar com a preferida» (que era a UT0) passa al roadmap. | Així reduïm l'MVP. |
-| Sessió 2 | ~~Fem servir Spring Boot, MySQL i web (HTML, CSS i JavaScript).~~ Substituïda: MySQL → MariaDB (01-12-2026) i Spring Boot 3.x → 4.x (24-12-2026). | Va amb el que fem al mòdul. |
+| Sessió 2 | ~~Fem servir Spring Boot, MySQL i web (HTML, CSS i JavaScript).~~ Substituïda: MySQL → MariaDB (01-12-2026) i Spring Boot 3.x → 4.x (21-12-2026). | Va amb el que fem al mòdul. |
 | Sessió 2 | Tractem les dades personals segons l'RGPD. | Guardem correu i contrasenya. |
 | Sessió 2 | Ens fixem en el model d'una startup de producte SaaS petita. | Fa un producte propi i el manté, no treballa per encàrrec. |
 | UT1 revisada | El públic inicial de l'MVP són famílies i aficionats. | Cobreix N1 i N2 (importància alta). L'MVP no té espais d'equip per resoldre N3. |
@@ -49,7 +49,7 @@
 | Repartiment per tipus de document: Part A (requisits, dades, pantalles), Part B (arquitectura, API, execució) i coordinació (dossier, README), amb revisions creuades. | Les tres funcionalitats comparteixen dades, API i pantalles. Si cadascú en documentés una, sortirien tres models incompatibles. |
 | Lliurament de la UT03: 15-01-2027. | Calendari de l'enunciat. |
 
-## Revisions conjuntes 1 i 2, 24-12-2026
+## Revisions conjuntes 1 i 2 (reunió núm. 3), 21-12-2026
 
 | Decisió | Per què |
 |---|---|

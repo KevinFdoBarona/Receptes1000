@@ -36,7 +36,7 @@ Vegeu `abast.md`. Hi ha tres precisions noves: només es valoren receptes públi
 |---|---|---|---|
 | Equip de 3 persones | Totes | Tot el treball. | Disponible: 60 h per persona, confirmades l'01-12-2026. |
 | Ordinadors personals | Totes | Desenvolupar, provar i documentar. | Disponibles: Windows x86 (Kevin, Diego) i Mac M1 ARM de 8 GB (Marc). |
-| Java (JDK 21), Maven i Spring Boot 4.x | 3–5 | Part de servidor. | Programari lliure. Versió decidida el 24-12-2026. |
+| Java (JDK 21), Maven i Spring Boot 4.x | 3–5 | Part de servidor. | Programari lliure. Versió decidida el 21-12-2026. |
 | MariaDB 10.11 | 3–6 | Guardar les dades. | Decidit l'01-12-2026 (substitueix MySQL). Provat el 06-11 i el 24-12-2026. |
 | Git i GitHub | Totes | Repositori i context. | Disponible. |
 | Paper o eina de diagrames gratuïta | 2 | Bocets i esquemes. | Disponible. |

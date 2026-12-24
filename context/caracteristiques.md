@@ -29,7 +29,7 @@
 - Git i GitHub.
 - Disseny que s'adapti a mòbil i ordinador.
 
-Decisions vigents des de l'01-12-2026 i el 24-12-2026 (vegeu `decisions.md`). El detall és a [`docs/arquitectura.md`](../docs/arquitectura.md). Els criteris d'acceptació complets, amb codis HTTP, són a [`docs/requisits.md`](../docs/requisits.md#criteris-dacceptació).
+Decisions vigents des de l'01-12-2026 i el 21-12-2026 (vegeu `decisions.md`). El detall és a [`docs/arquitectura.md`](../docs/arquitectura.md). Els criteris d'acceptació complets, amb codis HTTP, són a [`docs/requisits.md`](../docs/requisits.md#criteris-dacceptació).
 
 ## Protecció de dades
 

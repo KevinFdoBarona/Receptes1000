@@ -4,7 +4,7 @@
 
 **Funció del document:** sortida del disseny i entrada per organitzar la feina i preparar els encàrrecs a un agent. Les condicions de «feta» de cada tasca són la base de validació.
 
-El repartiment d'hores i de tasques es va aprovar el 24-12-2026. Són estimacions, no hores registrades.
+El repartiment d'hores i de tasques es va aprovar el 21-12-2026. Són estimacions, no hores registrades.
 
 ## B4 · Pla de tasques
 
@@ -106,8 +106,8 @@ flowchart TB
 
 | Moment | Què es revisa | Per què |
 |---|---|---|
-| Revisió 1 (feta el 24-12-2026) | Model de dades i SQL | Un canvi posterior afecta tothom |
-| Revisió 2 (feta el 24-12-2026) | Contractes de B3 amb les pantalles i les dades | L'API i les pantalles han d'encaixar |
+| Revisió 1 (feta el 21-12-2026) | Model de dades i SQL | Un canvi posterior afecta tothom |
+| Revisió 2 (feta el 21-12-2026) | Contractes de B3 amb les pantalles i les dades | L'API i les pantalles han d'encaixar |
 | Després de T05 | EC2 o demo local | Per no descobrir el problema a la setmana 12 |
 | T16 | Recorregut complet | Uneix les tres funcionalitats |
 
